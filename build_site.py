@@ -62,10 +62,10 @@ D1 = svg(470, "Architecture: data feeds the physics engine; capacity, options, c
 i = box(280, 122, 240, 90, "grid-engine", "MATPOWER cases to PGM input,|seasons, outage sets, capacity,|reactive-limit outer loop", "bold")
 i += box(10, 20, 250, 92, "Power Grid Model (LF Energy)", "the C++ solver European grid|operators use; batch Newton-|Raphson over all outage cases")
 i += box(540, 20, 250, 92, "OpenGridFM / GENCO", "grid foundation-model predictions:|certify or reject each answer,|then warm-start the exact solver")
-i += box(10, 228, 250, 92, "Contributed back to PGM", "PR #1720: IEEE 118 validation case|issue #1609: warm-start benchmarks|re-run on the maintainers' branch")
+i += box(10, 228, 250, 92, "Offered back to PGM", "PR #1720: IEEE 118 case (approved,|not yet merged); #1609: warm-start|benchmarks on maintainers' branch")
 i += box(540, 228, 250, 92, "Independent referees", "PYPOWER (MATPOWER's algorithm):|19,041 cases; PGM's own IEEE 300|reference: 1.1e-13 pu")
 i += arrow(260, 80, 292, 126) + arrow(540, 80, 508, 126) + arrow(292, 208, 258, 242) + arrow(508, 208, 542, 242, "dash")
-D2 = svg(330, "Integration: Power Grid Model is the solver; OpenGridFM and GENCO predictions are checked and used as warm starts; PYPOWER is the independent referee; contributions flow back upstream.", i)
+D2 = svg(330, "Integration: Power Grid Model is the solver; OpenGridFM and GENCO predictions are checked and used as warm starts; PYPOWER is the independent referee; an IEEE 118 validation case is offered back as a pull request.", i)
 
 # D3 Set Transformer
 i = ""

@@ -4,15 +4,21 @@
 <header>
   <div class="brand">Certified Interconnection</div>
   <nav>
-    <a href="#problem">Problem</a><a href="#how">Architecture</a><a href="#engine">1 Engine</a><a href="#capacity">2 Capacity</a><a href="#room">3 Room</a><a href="#cost">4 Cost</a><a href="#certify">5 Certify</a><a href="#scale">Scale</a><a href="#ai">AI</a><a href="#docs">Docs</a><a href="#code">Code</a>
+    <a href="#problem">Problem</a><a href="#how">Architecture</a><a href="#engine">1 Engine</a><a href="#capacity">2 Capacity</a><a href="#room">3 Room</a><a href="#cost">4 Cost</a><a href="#certify">5 Certify</a><a href="#scale">Scale</a><a href="#queue">Queue</a><a href="#ai">AI</a><a href="#docs">Docs</a><a href="#code">Code</a>
   </nav>
 </header>
 
 <div class="intro">
   <p class="lede">Deciding what connects to the power grid, project by project and as a whole.</p>
   <p class="muted" style="font-size:13.5px">An AC-feasibility-verified research framework for individual and cluster interconnection capacity, under specified operating and contingency assumptions. It is not an operator's full interconnection study.</p>
-  <p>New solar farms, batteries and data centers wait years to connect, and most never do. Certified Interconnection is an open-source study engine that tells each project, and the whole cluster asking at the same time, how much the grid can take under every outage and season, what it would take to make room, how long and how much, and when a fast answer can be trusted without the full study.</p>
-  <p class="muted">Led by <a href="https://sehajr-singhs.github.io/">Sehaj Randhir Singh</a>. Built on <a href="https://github.com/PowerGridModel/power-grid-model">Power Grid Model</a>; designed to check grid AI models like OpenGridFM. Every number below is computed by code in the repositories and reproducible from them.</p>
+  <p>New solar farms, batteries and data centers wait years to connect: of PJM's requests submitted from 2008 to 2017, only 24% reached service. Certified Interconnection is an open-source study engine that tells each project, and the whole cluster asking at the same time, how much the grid can take under defined outage sets (every single-line outage and common-tower doubles) in three studied seasons, what it would take to make room, how long and how much, and when a fast answer can be trusted without the full study.</p>
+  <p><b>AI proposes. Physics verifies. Optimization decides. When a fast answer can't be trusted, it goes to the full study.</b></p>
+  <div class="stats">
+    <div><b>19,041</b>AC cases checked against an independent solver, 0 convergence disagreements</div>
+    <div><b>2,551 MW</b>vs 977 MW first come, synthetic Texas 2,000-bus clusters with PJM-sized requests</div>
+    <div><b>609 of 989</b>grid foundation-model answers certified, no wrong one passed</div>
+  </div>
+  <p class="muted">Led by <a href="https://sehajr-singhs.github.io/">Sehaj Randhir Singh</a>. Built on <a href="https://github.com/PowerGridModel/power-grid-model">Power Grid Model</a>; designed to check grid AI models like OpenGridFM. Every number below is computed by code from result files. Steps 1 to 4 reproduce from the public repositories; Step 5, the AI layer and the queue model currently run from private or unreleased code, and are marked where they appear. All results are on public and synthetic test grids, not utility deployments.</p>
   <div class="links"><a class="solid" href="https://github.com/certified-interconnection">Code</a><a href="https://github.com/certified-interconnection/grid-engine/blob/master/docs/REPORT.md">Full report</a><a href="https://github.com/certified-interconnection/grid-engine/blob/master/docs/FORMULATION.md">Problem statement</a><a href="https://github.com/certified-interconnection/pjm-queue-data">PJM queue data</a></div>
 </div>
 
@@ -25,7 +31,7 @@
   <div><b>8,190</b>generation requests in PJM's public queue</div>
   <div><b>24%</b>of requests submitted 2008 to 2017 reached service</div>
   <div><b>72%</b>of them withdrew</div>
-  <div><b>68%</b>of active requests share their county with 5+ others</div>
+  <div><b>68%</b>of active requests share their county with 5+ others (a geographic signal, not proof they share lines)</div>
 </div>
 {{fig f_pjm.svg | Left: 24% of 2008-2017 requests reached service, 72% withdrew. Right: median years from request to service by submit year. | Left: what happened to requests submitted 2008 to 2017. Right: for the ones that made it, the median time from request to service by the year they entered the queue.}}
 
@@ -95,13 +101,18 @@
 <div class="sec-label tight">Certify or defer</div>
 <p>A fast linear pick is wrong about one time in five. Instead of checking every pick with the full study, each is scored by AC on only its ten riskiest outages and certified if the score clears a threshold chosen by fixed-sequence testing on calibration clusters, so the bound holds for the picks the screen actually makes.</p>
 {{D4}}
-<div class="stats">
-  <div><b>81.6%</b>of fast picks certified (target error 5%)</div>
-  <div><b>1.5%</b>of certified picks fail AC (9 of 612; 95% interval 0.7% to 2.8%)</div>
-  <div><b>42</b>AC solves per decision instead of 178</div>
-  <div><b>9.1%</b>certified when DC's own margin is the score</div>
-</div>
-{{fig f_certify.svg | Left: share of picks failing AC by score quintile, flat for the DC margin, concentrated in the lowest quintile for the screened AC score. Right: certified share and AC solves per decision. | Left: DC's own margin barely ranks risk; the screened AC score puts almost all failures in its lowest fifth. Right: certified share (bars) and AC work per decision (x; dotted line = full check). Over 200 random splits the test error exceeded 5% in 1.5% of them. Limits: one grid, single outages; the strict rule certifies in 119 of 200 splits, and a variant chosen after seeing results certifies in all 200.}}
+<p class="muted" style="font-size:13.5px">This is statistical certification: a bound, at 95% confidence, on the share of certified picks that fail AC, assuming new picks resemble the calibration picks. It is not a proof for each individual pick. Private code for now.</p>
+<div class="res-wrap"><table>
+  <tr><th>How the rule was tested</th><th>Certified</th><th>Fail AC</th><th>AC solves</th></tr>
+  <tr><td>Rule fixed in advance, one split (750 test picks)</td><td class="n">81.6%</td><td class="n">1.5% (9/612)</td><td class="n">42 (vs 178)</td></tr>
+  <tr><td>Same rule, 200 random splits (certifies at all in 119)</td><td class="n">48.9% avg</td><td class="n">3.0% pooled</td><td class="n">96</td></tr>
+  <tr><td>Variant chosen after seeing those splits, exploratory (certifies in 200 of 200)</td><td class="n">82.2% avg</td><td class="n">3.0% pooled</td><td class="n">41</td></tr>
+  <tr><td>Rule frozen in a written protocol, tested on a held-out season</td><td class="n">83%</td><td class="n">3.2%</td><td class="n">~42</td></tr>
+  <tr><td>Same, tested with common-tower outages added</td><td class="n">91%</td><td class="n">1.5%</td><td class="n">~42</td></tr>
+  <tr><td>Same, calibrated on IEEE 118 and used on IEEE 300</td><td class="n">95%</td><td class="n">61% (the bound breaks)</td><td class="n">n/a</td></tr>
+</table></div>
+<p class="muted" style="font-size:13px">AC solves are per decision, against 178 for the full check. 95% interval for the first row: 0.7% to 2.8%. The first row is one good split, not the typical one. Across a new grid the calibration does not carry over, so each network needs its own calibration. DC's own margin as the score certifies only 9.1%.</p>
+{{fig f_certify.svg | Left: share of picks failing AC by score quintile, flat for the DC margin, concentrated in the lowest quintile for the screened AC score. Right: certified share and AC solves per decision. | Left: DC's own margin barely ranks risk; the screened AC score puts almost all failures in its lowest fifth. Right: certified share (bars) and AC work per decision (x; dotted line = full check). Results from one split of IEEE 118 clusters, single outages.}}
 
 <div class="sec-label" id="scale">Bigger grids and a scalable search</div>
 <p>Steps 2 and 3 on larger grids, and a way to choose a cluster that stays fast as clusters grow. Every admitted set below is re-checked in full AC against every single outage, and outages the grid already fails before any request (for example 33 of 322 on IEEE 300 at summer peak) are left out of every study, so no request is blamed for them.</p>
@@ -123,6 +134,17 @@
 <h3>The engine at 25,000 buses</h3>
 <p>On the 25,000-bus synthetic grid, 200 sampled single outages solved by both the engine and PYPOWER agree on voltage magnitude to 7.3e-13 pu, with no case converging in only one of them.</p>
 
+<div class="sec-label" id="queue">What it could mean for the queue</div>
+<p>To ask what faster, trustworthy studies could do for the queue, we built an exploratory discrete-event model of PJM's cluster process (Manual 14H phases, decision points and restudies), calibrated on PJM's own queue file. It reproduces the 2008 to 2017 cohorts within tolerance (completion 24.4% simulated vs 24.6% observed, plus time to operation and to withdrawal), but not the 2018 to 2023 cohorts, which are still moving through the queue.</p>
+<p>Then we ran it with the changes a certified screen would bring: studies 4.3 times faster (the AC work saved per decision in Step 5), half the restudies, and 25% fewer speculative requests.</p>
+<div class="stats">
+  <div><b>5.24 &rarr; 3.45</b>median years from request to operation</div>
+  <div><b>17.1% &rarr; 24.9%</b>share of requests that reach operation</div>
+  <div><b>+37%</b>MW reaching operation per year (17,696 &rarr; 24,170)</div>
+</div>
+{{fig f_queue.svg | Bars with 5th to 95th percentile whiskers: median years to operation and share of requests that connect, for today and four scenarios. | Median over 50 runs, whiskers 5th to 95th percentile. Across the sensitivity tests the cut in time to operation ranges from 14.5% to 45.3%, and the two inputs that move it most (how often restudies happen, and how much of a study is analysis rather than waiting) have no public source.}}
+<p class="muted" style="font-size:13px">This is a scenario model, not a measurement or a forecast. It shows the size of what's at stake if studies get faster and restudies rarer; it does not show that this project delivers those changes on a real queue. Code in an unreleased branch, to be published with its report.</p>
+
 <div class="sec-label" id="ai">The AI layer</div>
 <p>Learned models predict how far full AC capacity sits from the linear answer, for any set of requests. The Set Transformer treats the cluster as a set: order doesn't matter, and attention lets every pair of requests interact, which is exactly what a cluster study is about. Its output starts at zero, so before training it is the linear answer.</p>
 {{D3}}
@@ -140,13 +162,13 @@
 <div class="repo"><div class="dot"></div><div><a href="https://github.com/certified-interconnection/pjm-queue-data"><b>pjm-queue-data</b></a><span class="tag">public</span><br><span class="muted">Every generation request in PJM's public queue, cleaned, with completion, withdrawal and crowding statistics.</span></div></div>
 <div class="repo"><div class="dot"></div><div><b>certify-or-defer</b><span class="tag">private for now</span><br><span class="muted">Step 5, the learned AC corrections (Set Transformer, operator graph) and the cluster-selection reproduction.</span></div></div>
 <div class="repo"><div class="dot"></div><div><a href="https://github.com/sehajr-singhs/genco-certify"><b>genco-certify</b></a><span class="tag">public</span><br><span class="muted">Certify-or-reject and warm starts for grid foundation-model predictions (GENCO, OpenGridFM).</span></div></div>
-<div class="repo"><div class="dot"></div><div><a href="https://github.com/PowerGridModel/power-grid-model/pull/1720"><b>Power Grid Model #1720 and #1609</b></a><span class="tag">upstream</span><br><span class="muted">IEEE 118-bus validation case, and warm-start benchmarks re-run on the maintainers' experimental branch (<a href="https://github.com/sehajr-singhs/pgm-warmstart-bench">scripts</a>).</span></div></div>
+<div class="repo"><div class="dot"></div><div><a href="https://github.com/PowerGridModel/power-grid-model/pull/1720"><b>Power Grid Model #1720 and #1609</b></a><span class="tag">PR approved, not yet merged</span><br><span class="muted">PR #1720: IEEE 118-bus validation case, approved by a maintainer and waiting to merge. Issue #1609: warm-start benchmarks re-run on the maintainers' experimental branch (not merged code) (<a href="https://github.com/sehajr-singhs/pgm-warmstart-bench">scripts</a>).</span></div></div>
 
 <div class="sec-label" id="roadmap">Next</div>
 <ol class="road">
   <li><b>Bigger grids:</b> the Texas 2,000-bus bus-by-bus capacity map in every season, Step 5 on Texas, and post-fault stability (dynamics), on top of the cluster results above.</li>
   <li><b>Guarantees everywhere:</b> certify or defer for every stage (capacity, options, cost), and for double outages.</li>
-  <li><b>AI proposes, physics decides:</b> OpenGridFM and the operator graph as the fast proposal inside certify or defer, and warm starts built into Power Grid Model upstream.</li>
+  <li><b>AI proposes, physics decides:</b> OpenGridFM and the operator graph as the fast proposal inside certify or defer, and warm starts proposed to Power Grid Model.</li>
   <li><b>Fair cost sharing</b> that survives withdrawals without a full restudy.</li>
   <li><b>Dynamics:</b> stability after a fault for inverter-based projects (ANDES) and short-circuit strength.</li>
   <li><b>Real networks:</b> a utility or ISO partner for a full, published validation, and review by planning engineers.</li>

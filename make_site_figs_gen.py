@@ -55,3 +55,19 @@ for i, (k, lab) in enumerate(sets):
 ax.set_xticks(range(4), [f"{l}\nof {B[k]['n']:,}" for k, l in sets], fontsize=8.5); ax.set_ylabel("outage cases, summer peak")
 ax.set_ylim(0, 360); ax.legend(loc="upper left")
 save(fig, "f_breaker")
+
+# queue model: median years to operation and share that connects, today vs each change (exploratory scenario model)
+Q = J(H / "certinter/ge-queue/results/queue_impact.json")["headline"]
+order = [("baseline", "today"), ("speed_2x", "studies\n2x faster"), ("restudy_50pct_fewer", "half the\nrestudies"),
+         ("combined_conservative", "combined\n(low)"), ("combined_certified", "combined\n(certified)")]
+fig, ax = plt.subplots(1, 2, figsize=(9, 3.3))
+for a, key, lab, fmt in [(ax[0], "median_cod_years", "median years, request to operation", "{:.2f}"),
+                         (ax[1], "completion_share", "% of requests that connect", "{:.1f}%")]:
+    v = [Q[k][key]["median"] * (100 if key == "completion_share" else 1) for k, _ in order]
+    lo = [v[i] - Q[k][key]["p05"] * (100 if key == "completion_share" else 1) for i, (k, _) in enumerate(order)]
+    hi = [Q[k][key]["p95"] * (100 if key == "completion_share" else 1) - v[i] for i, (k, _) in enumerate(order)]
+    a.bar(range(len(order)), v, 0.6, fill=False, edgecolor=K, lw=1.0, hatch="////" if key == "median_cod_years" else "")
+    a.errorbar(range(len(order)), v, yerr=[lo, hi], fmt="none", ecolor=K, elinewidth=0.9, capsize=3)
+    for i, x in enumerate(v): a.text(i, x + hi[i] + max(v) * 0.03, fmt.format(x), ha="center", fontsize=8)
+    a.set_xticks(range(len(order)), [l for _, l in order], fontsize=7.8); a.set_ylabel(lab); a.set_ylim(0, max(v) * 1.3)
+save(fig, "f_queue")
