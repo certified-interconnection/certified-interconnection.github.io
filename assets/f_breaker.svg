@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="230.4pt" viewBox="0 0 648 230.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T09:52:22.380410</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 230.4 
+L 648 230.4 
+L 648 0 
+L 0 0 
+L 0 230.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 47.9 182.18 
+L 637.74 182.18 
+L 637.74 10.26 
+L 47.9 10.26 
+L 47.9 182.18 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 74.710909 182.18 
+L 126.602991 182.18 
+L 126.602991 171.196222 
+L 74.710909 171.196222 
+L 74.710909 182.18 
+z
+" clip-path="url(#pbb93b13a72)" style="fill: none; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 126.602991 182.18 
+L 178.495073 182.18 
+L 178.495073 172.151333 
+L 126.602991 172.151333 
+z
+" clip-path="url(#pbb93b13a72)" style="fill: url(#h2bbb23250e); stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 218.855582 182.18 
+L 270.747664 182.18 
+L 270.747664 80.938222 
+L 218.855582 80.938222 
+L 218.855582 182.18 
+z
+" clip-path="url(#pbb93b13a72)" style="fill: none; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 270.747664 182.18 
+L 322.639746 182.18 
+L 322.639746 141.110222 
+L 270.747664 141.110222 
+z
+" clip-path="url(#pbb93b13a72)" style="fill: url(#h2bbb23250e); stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 363.000254 182.18 
+L 414.892336 182.18 
+L 414.892336 158.779778 
+L 363.000254 158.779778 
+L 363.000254 182.18 
+z
+" clip-path="url(#pbb93b13a72)" style="fill: none; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 414.892336 182.18 
+L 466.784418 182.18 
+L 466.784418 174.061556 
+L 414.892336 174.061556 
+z
+" clip-path="url(#pbb93b13a72)" style="fill: url(#h2bbb23250e); stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 507.144927 182.18 
+L 559.037009 182.18 
+L 559.037009 29.362222 
+L 507.144927 29.362222 
+L 507.144927 182.18 
+z
+" clip-path="url(#pbb93b13a72)" style="fill: none; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 559.037009 182.18 
+L 610.929091 182.18 
+L 610.929091 163.555333 
+L 559.037009 163.555333 
+z
+" clip-path="url(#pbb93b13a72)" style="fill: url(#h2bbb23250e); stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m2bfd92bfbf" d="M 0 0 
+L 0 3.5 
+" style="stroke: #111111; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m2bfd92bfbf" x="126.602991" y="182.18" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(98.45803 195.683828)">single line</text>
+      <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(106.133929 205.314594)">of 2,756</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m2bfd92bfbf" x="270.747664" y="182.18" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(247.719968 195.683828)">bus fault</text>
+      <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(250.278601 205.256156)">of 1,836</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m2bfd92bfbf" x="414.892336" y="182.18" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(381.63011 195.683828)">stuck breaker</text>
+      <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(394.423274 205.256156)">(sample)</text>
+      <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(399.540539 214.828484)">of 500</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m2bfd92bfbf" x="559.037009" y="182.18" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(528.333415 195.683828)">common tower</text>
+      <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(543.685212 205.256156)">of 718</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <defs>
+       <path id="m505e98504d" d="M 0 0 
+L -3.5 0 
+" style="stroke: #111111; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m505e98504d" x="47.9" y="182.18" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="40.9" y="185.814492" transform="rotate(-0 40.9 185.814492)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m505e98504d" x="47.9" y="158.302222" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="40.9" y="161.936714" transform="rotate(-0 40.9 161.936714)">50</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m505e98504d" x="47.9" y="134.424444" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="40.9" y="138.058937" transform="rotate(-0 40.9 138.058937)">100</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m505e98504d" x="47.9" y="110.546667" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="40.9" y="114.181159" transform="rotate(-0 40.9 114.181159)">150</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m505e98504d" x="47.9" y="86.668889" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="40.9" y="90.303381" transform="rotate(-0 40.9 90.303381)">200</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m505e98504d" x="47.9" y="62.791111" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="40.9" y="66.425603" transform="rotate(-0 40.9 66.425603)">250</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m505e98504d" x="47.9" y="38.913333" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="40.9" y="42.547826" transform="rotate(-0 40.9 42.547826)">300</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m505e98504d" x="47.9" y="15.035556" style="fill: #111111; stroke: #111111; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="40.9" y="18.670048" transform="rotate(-0 40.9 18.670048)">350</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="17.701094" y="96.22" transform="rotate(-90 17.701094 96.22)">outage cases, summer peak</text>
+    </g>
+   </g>
+   <g id="patch_11">
+    <path d="M 47.9 182.18 
+L 47.9 10.26 
+" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 47.9 182.18 
+L 637.74 182.18 
+" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="100.65695" y="168.330889" transform="rotate(-0 100.65695 168.330889)">23</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="152.549032" y="169.286" transform="rotate(-0 152.549032 169.286)">21</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="244.801623" y="78.072889" transform="rotate(-0 244.801623 78.072889)">212</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="296.693705" y="138.244889" transform="rotate(-0 296.693705 138.244889)">86</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="388.946295" y="155.914444" transform="rotate(-0 388.946295 155.914444)">49</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="440.838377" y="171.196222" transform="rotate(-0 440.838377 171.196222)">17</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="533.090968" y="26.496889" transform="rotate(-0 533.090968 26.496889)">320</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="584.98305" y="160.69" transform="rotate(-0 584.98305 160.69)">39</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_13">
+     <path d="M 56.45 26.078984 
+L 75.45 26.078984 
+L 75.45 19.428984 
+L 56.45 19.428984 
+L 56.45 26.078984 
+z
+" style="fill: none; stroke: #111111; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: start; fill: #111111" x="83.05" y="26.078984" transform="rotate(-0 83.05 26.078984)">AC says unsafe</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 56.45 40.073672 
+L 75.45 40.073672 
+L 75.45 33.423672 
+L 56.45 33.423672 
+z
+" style="fill: url(#h2bbb23250e); stroke: #111111; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: start; fill: #111111" x="83.05" y="40.073672" transform="rotate(-0 83.05 40.073672)">DC says safe anyway</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbb93b13a72">
+   <rect x="47.9" y="10.26" width="589.84" height="171.92"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h2bbb23250e" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="none"/>
+   <path d="M -36 36 
+L 36 -36 
+M -33 39 
+L 39 -33 
+M -30 42 
+L 42 -30 
+M -27 45 
+L 45 -27 
+M -24 48 
+L 48 -24 
+M -21 51 
+L 51 -21 
+M -18 54 
+L 54 -18 
+M -15 57 
+L 57 -15 
+M -12 60 
+L 60 -12 
+M -9 63 
+L 63 -9 
+M -6 66 
+L 66 -6 
+M -3 69 
+L 69 -3 
+M 0 72 
+L 72 0 
+M 3 75 
+L 75 3 
+M 6 78 
+L 78 6 
+M 9 81 
+L 81 9 
+M 12 84 
+L 84 12 
+M 15 87 
+L 87 15 
+M 18 90 
+L 90 18 
+M 21 93 
+L 93 21 
+M 24 96 
+L 96 24 
+M 27 99 
+L 99 27 
+M 30 102 
+L 102 30 
+M 33 105 
+L 105 33 
+M 36 108 
+L 108 36 
+" style="fill: #111111; stroke: #111111; stroke-width: 0.6; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

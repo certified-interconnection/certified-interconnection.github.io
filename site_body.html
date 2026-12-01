@@ -4,7 +4,7 @@
 <header>
   <div class="brand">Certified Interconnection</div>
   <nav>
-    <a href="#problem">Problem</a><a href="#how">Architecture</a><a href="#engine">1 Engine</a><a href="#capacity">2 Capacity</a><a href="#room">3 Room</a><a href="#cost">4 Cost</a><a href="#certify">5 Certify</a><a href="#ai">AI</a><a href="#docs">Docs</a><a href="#code">Code</a>
+    <a href="#problem">Problem</a><a href="#how">Architecture</a><a href="#engine">1 Engine</a><a href="#capacity">2 Capacity</a><a href="#room">3 Room</a><a href="#cost">4 Cost</a><a href="#certify">5 Certify</a><a href="#scale">Scale</a><a href="#ai">AI</a><a href="#docs">Docs</a><a href="#code">Code</a>
   </nav>
 </header>
 
@@ -103,6 +103,26 @@
 </div>
 {{fig f_certify.svg | Left: share of picks failing AC by score quintile, flat for the DC margin, concentrated in the lowest quintile for the screened AC score. Right: certified share and AC solves per decision. | Left: DC's own margin barely ranks risk; the screened AC score puts almost all failures in its lowest fifth. Right: certified share (bars) and AC work per decision (x; dotted line = full check). Over 200 random splits the test error exceeded 5% in 1.5% of them. Limits: one grid, single outages; the strict rule certifies in 119 of 200 splits, and a variant chosen after seeing results certifies in all 200.}}
 
+<div class="sec-label" id="scale">Bigger grids and a scalable search</div>
+<p>Steps 2 and 3 on larger grids, and a way to choose a cluster that stays fast as clusters grow. Every admitted set below is re-checked in full AC against every single outage, and outages the grid already fails before any request (for example 33 of 322 on IEEE 300 at summer peak) are left out of every study, so no request is blamed for them.</p>
+<h3>Real PJM request sizes on a 2,000-bus grid</h3>
+<p>On the synthetic Texas 2,000-bus grid: 20 clusters of 5 to 8 co-located requests, sizes drawn from PJM's public queue, 14,116 MW requested. Choosing each cluster as a whole admits 2,551 MW against 977 MW for first come, and every final answer passed the full AC check against all 2,756 single outages. Screening only the 30 outages the linear model ranks worst was not enough: in 18 of 20 clusters the answer found on that screen failed the full check, and the search had to add the outages it missed and try again.</p>
+<div class="stats">
+  <div><b>2,551 MW</b>admitted by choosing each cluster as a whole, vs 977 MW first come</div>
+  <div><b>20 of 20</b>final answers pass the full AC check (2,756 outages)</div>
+  <div><b>18 of 20</b>clusters where the DC-ranked screen missed a binding outage</div>
+</div>
+<h3>IEEE 300</h3>
+<p>Over 90 clusters of nearby requests in three seasons, the exact best subset admits 29,680 MW against 21,674 MW for first come (+37%), and +43% once common-tower double outages are included.</p>
+<h3>A search that scales</h3>
+<p>The exact best subset doubles in cost with every extra request. A local search starts from the best of three fast methods (DC pick plus AC repair, DC with linearized AC cuts, and an AC greedy pass), then tries add and swap moves and keeps the first one that passes the full AC check. On 22 jobs per grid, from 5 to 50 requests plus a whole-region queue, it was AC-secure on every job and matched the exact best on 17 of 18 jobs on IEEE 118 and 18 of 18 on IEEE 300 where the exact answer could run, admitting about 2.1 and 3.9 times the MW of first come. The unchecked DC pick admits more, but fails full AC in about half the jobs. Branch ratings on these two test grids are synthetic (worst single-outage flow divided by 0.7), so the totals compare methods rather than predict a real grid.</p>
+{{fig f_scale.svg | Bars: total MW admitted and AC-secure jobs out of 22 for first come, DC plus repair, constraint generation, local search and the unchecked DC pick, on IEEE 118 and IEEE 300. | Every method except the unchecked DC pick is AC-secure on all 22 jobs; local search admits the most among them.}}
+<h3>Breaker failures and bus faults</h3>
+<p>On the Texas grid at summer peak, bus faults and stuck breakers cause far more unsafe cases than single-line outages, and the linear check calls 86 bus-fault cases safe that full AC rejects, against 21 for single lines. These are outage types PJM's own study reports cite often.</p>
+{{fig f_breaker.svg | Paired bars per outage type: AC-insecure cases and how many of those the DC check calls secure, for single line, bus fault, stuck breaker and common tower. | Texas 2,000, summer peak. Open bars: outages full AC calls unsafe. Hatched: of those, the ones the linear check calls safe.}}
+<h3>The engine at 25,000 buses</h3>
+<p>On the 25,000-bus synthetic grid, 200 sampled single outages solved by both the engine and PYPOWER agree on voltage magnitude to 7.3e-13 pu, with no case converging in only one of them.</p>
+
 <div class="sec-label" id="ai">The AI layer</div>
 <p>Learned models predict how far full AC capacity sits from the linear answer, for any set of requests. The Set Transformer treats the cluster as a set: order doesn't matter, and attention lets every pair of requests interact, which is exactly what a cluster study is about. Its output starts at zero, so before training it is the linear answer.</p>
 {{D3}}
@@ -124,7 +144,7 @@
 
 <div class="sec-label" id="roadmap">Next</div>
 <ol class="road">
-  <li><b>Bigger grids:</b> Steps 2 to 5 on the 2,000-bus Texas grid with real PJM project sizes.</li>
+  <li><b>Bigger grids:</b> the Texas 2,000-bus bus-by-bus capacity map in every season, Step 5 on Texas, and post-fault stability (dynamics), on top of the cluster results above.</li>
   <li><b>Guarantees everywhere:</b> certify or defer for every stage (capacity, options, cost), and for double outages.</li>
   <li><b>AI proposes, physics decides:</b> OpenGridFM and the operator graph as the fast proposal inside certify or defer, and warm starts built into Power Grid Model upstream.</li>
   <li><b>Fair cost sharing</b> that survives withdrawals without a full restudy.</li>
