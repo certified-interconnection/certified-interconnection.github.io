@@ -52,7 +52,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="165.932174" y="203.248984" transform="rotate(-0 165.932174 203.248984)">1</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="165.932174" y="203.248984" transform="rotate(-0 165.932174 203.248984)">1</text>
      </g>
     </g>
     <g id="xtick_2">
@@ -62,7 +62,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="247.999268" y="203.248984" transform="rotate(-0 247.999268 203.248984)">2</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="247.999268" y="203.248984" transform="rotate(-0 247.999268 203.248984)">2</text>
      </g>
     </g>
     <g id="xtick_3">
@@ -72,7 +72,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="330.066362" y="203.248984" transform="rotate(-0 330.066362 203.248984)">3</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="330.066362" y="203.248984" transform="rotate(-0 330.066362 203.248984)">3</text>
      </g>
     </g>
     <g id="xtick_4">
@@ -82,7 +82,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="412.133456" y="203.248984" transform="rotate(-0 412.133456 203.248984)">4</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="412.133456" y="203.248984" transform="rotate(-0 412.133456 203.248984)">4</text>
      </g>
     </g>
     <g id="xtick_5">
@@ -92,7 +92,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="494.20055" y="203.248984" transform="rotate(-0 494.20055 203.248984)">5</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="494.20055" y="203.248984" transform="rotate(-0 494.20055 203.248984)">5</text>
      </g>
     </g>
     <g id="xtick_6">
@@ -102,11 +102,11 @@ L 0 3.5
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="576.267643" y="203.248984" transform="rotate(-0 576.267643 203.248984)">6</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="576.267643" y="203.248984" transform="rotate(-0 576.267643 203.248984)">6</text>
      </g>
     </g>
     <g id="text_7">
-     <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="382.22" y="216.493672" transform="rotate(-0 382.22 216.493672)">years from queue entry to operation (x = median, line = 25th to 75th percentile)</text>
+     <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="382.22" y="216.493672" transform="rotate(-0 382.22 216.493672)">years from queue entry to operation (x = median, line = 25th to 75th percentile)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -122,7 +122,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_8">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="119.7" y="184.490856" transform="rotate(-0 119.7 184.490856)">other (n=154)</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="119.7" y="184.490856" transform="rotate(-0 119.7 184.490856)">other (n=154)</text>
      </g>
     </g>
     <g id="ytick_2">
@@ -132,7 +132,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_9">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="119.7" y="161.280466" transform="rotate(-0 119.7 161.280466)">hydro (n=32)</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="119.7" y="161.280466" transform="rotate(-0 119.7 161.280466)">hydro (n=32)</text>
      </g>
     </g>
     <g id="ytick_3">
@@ -142,7 +142,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_10">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="119.7" y="138.070077" transform="rotate(-0 119.7 138.070077)">coal (n=65)</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="119.7" y="138.070077" transform="rotate(-0 119.7 138.070077)">coal (n=65)</text>
      </g>
     </g>
     <g id="ytick_4">
@@ -152,7 +152,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_11">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="119.7" y="114.829257" transform="rotate(-0 119.7 114.829257)">storage (n=40)</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="119.7" y="114.829257" transform="rotate(-0 119.7 114.829257)">storage (n=40)</text>
      </g>
     </g>
     <g id="ytick_5">
@@ -162,7 +162,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_12">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="119.7" y="91.649297" transform="rotate(-0 119.7 91.649297)">natural gas (n=401)</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="119.7" y="91.649297" transform="rotate(-0 119.7 91.649297)">natural gas (n=401)</text>
      </g>
     </g>
     <g id="ytick_6">
@@ -172,7 +172,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_13">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="119.7" y="68.438908" transform="rotate(-0 119.7 68.438908)">solar (n=345)</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="119.7" y="68.438908" transform="rotate(-0 119.7 68.438908)">solar (n=345)</text>
      </g>
     </g>
     <g id="ytick_7">
@@ -182,7 +182,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_14">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="119.7" y="45.228518" transform="rotate(-0 119.7 45.228518)">wind (n=116)</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="119.7" y="45.228518" transform="rotate(-0 119.7 45.228518)">wind (n=116)</text>
      </g>
     </g>
     <g id="ytick_8">
@@ -192,7 +192,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_15">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="119.7" y="22.018129" transform="rotate(-0 119.7 22.018129)">nuclear (n=44)</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="119.7" y="22.018129" transform="rotate(-0 119.7 22.018129)">nuclear (n=44)</text>
      </g>
     </g>
    </g>

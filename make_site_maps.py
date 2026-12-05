@@ -12,14 +12,14 @@ from matplotlib.animation import PillowWriter
 sys.path.insert(0, str(Path.home() / "certinter/grid-engine"))
 from gridengine import Engine, load_case
 
-K, BG = "#111111", "#ebe8e1"
+K, BG = "#111111", "#ffffff"
 OUT = Path(__file__).resolve().parent / "assets"
 R = json.load(open(Path.home() / "certinter/grid-engine/results/capacity_case118.json"))
 eng = Engine(load_case("case118"))
 G = nx.Graph([(b["f"], b["t"]) for b in eng.branches])
 pos = nx.kamada_kawai_layout(G)
 nodes = list(G.nodes)
-plt.rcParams.update({"font.family": "monospace", "font.size": 9, "text.color": K})
+plt.rcParams.update({"font.family": ["TeX Gyre Heros", "DejaVu Sans"], "font.size": 9, "text.color": K})
 SEAS = dict(summer_peak="summer peak", winter_peak="winter peak", light_load="light load")
 
 

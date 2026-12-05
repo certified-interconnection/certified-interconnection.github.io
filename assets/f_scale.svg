@@ -95,8 +95,8 @@ L 0 3.5
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(75.71685 224.803187)">first</text>
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(78.004569 233.361975)">come</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(75.71685 224.803187)">first</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(78.004569 233.361975)">come</text>
      </g>
     </g>
     <g id="xtick_2">
@@ -106,8 +106,8 @@ L 0 3.5
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(130.335594 224.803187)">DC +</text>
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(125.760157 233.361975)">repair</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(130.335594 224.803187)">DC +</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(125.760157 233.361975)">repair</text>
      </g>
     </g>
     <g id="xtick_3">
@@ -117,8 +117,8 @@ L 0 3.5
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(168.940307 224.803187)">constraint</text>
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(168.940307 233.361975)">generation</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(168.940307 224.803187)">constraint</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(168.940307 233.361975)">generation</text>
      </g>
     </g>
     <g id="xtick_4">
@@ -128,8 +128,8 @@ L 0 3.5
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(232.709926 224.803187)">local</text>
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(230.422208 233.361975)">search</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(232.709926 224.803187)">local</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(230.422208 233.361975)">search</text>
      </g>
     </g>
     <g id="xtick_5">
@@ -139,8 +139,8 @@ L 0 3.5
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(280.465514 224.803187)">DC pick</text>
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(271.314639 233.361975)">(unchecked)</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(280.465514 224.803187)">DC pick</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(271.314639 233.361975)">(unchecked)</text>
      </g>
     </g>
    </g>
@@ -157,7 +157,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="52.42" y="215.622492" transform="rotate(-0 52.42 215.622492)">0</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="52.42" y="215.622492" transform="rotate(-0 52.42 215.622492)">0</text>
      </g>
     </g>
     <g id="ytick_2">
@@ -167,7 +167,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_7">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="52.42" y="189.636838" transform="rotate(-0 52.42 189.636838)">2500</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="52.42" y="189.636838" transform="rotate(-0 52.42 189.636838)">2500</text>
      </g>
     </g>
     <g id="ytick_3">
@@ -177,7 +177,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_8">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="52.42" y="163.651184" transform="rotate(-0 52.42 163.651184)">5000</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="52.42" y="163.651184" transform="rotate(-0 52.42 163.651184)">5000</text>
      </g>
     </g>
     <g id="ytick_4">
@@ -187,7 +187,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_9">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="52.42" y="137.66553" transform="rotate(-0 52.42 137.66553)">7500</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="52.42" y="137.66553" transform="rotate(-0 52.42 137.66553)">7500</text>
      </g>
     </g>
     <g id="ytick_5">
@@ -197,7 +197,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_10">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="52.42" y="111.679875" transform="rotate(-0 52.42 111.679875)">10000</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="52.42" y="111.679875" transform="rotate(-0 52.42 111.679875)">10000</text>
      </g>
     </g>
     <g id="ytick_6">
@@ -207,7 +207,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_11">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="52.42" y="85.694221" transform="rotate(-0 52.42 85.694221)">12500</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="52.42" y="85.694221" transform="rotate(-0 52.42 85.694221)">12500</text>
      </g>
     </g>
     <g id="ytick_7">
@@ -217,7 +217,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_12">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="52.42" y="59.708567" transform="rotate(-0 52.42 59.708567)">15000</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="52.42" y="59.708567" transform="rotate(-0 52.42 59.708567)">15000</text>
      </g>
     </g>
     <g id="ytick_8">
@@ -227,11 +227,11 @@ L -3.5 0
       </g>
      </g>
      <g id="text_13">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="52.42" y="33.722913" transform="rotate(-0 52.42 33.722913)">17500</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="52.42" y="33.722913" transform="rotate(-0 52.42 33.722913)">17500</text>
      </g>
     </g>
     <g id="text_14">
-     <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="17.847813" y="117.724" transform="rotate(-90 17.847813 117.724)">total MW over 22 jobs</text>
+     <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="17.847813" y="117.724" transform="rotate(-90 17.847813 117.724)">total MW over 22 jobs</text>
     </g>
    </g>
    <g id="patch_8">
@@ -245,27 +245,27 @@ L 324.214989 211.988
 " style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_15">
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(77.763756 131.886748)">6.5k</text>
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(75.415834 140.670767)">22/22</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(77.763756 131.886748)">6.5k</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(75.415834 140.670767)">22/22</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(127.74686 82.532694)">11.2k</text>
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(127.74686 91.316713)">22/22</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(127.74686 82.532694)">11.2k</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(127.74686 91.316713)">22/22</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(180.077885 59.179345)">13.4k</text>
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(180.077885 67.963364)">22/22</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(180.077885 59.179345)">13.4k</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(180.077885 67.963364)">22/22</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(232.408911 58.343896)">13.5k</text>
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(232.408911 67.127915)">22/22</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(232.408911 58.343896)">13.5k</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(232.408911 67.127915)">22/22</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(284.739936 48.507224)">14.4k</text>
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(284.739936 57.291243)">12/22</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(284.739936 48.507224)">14.4k</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(284.739936 57.291243)">12/22</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="191.817495" y="17.46" transform="rotate(-0 191.817495 17.46)">IEEE 118: MW admitted, AC-secure jobs</text>
+    <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="191.817495" y="17.46" transform="rotate(-0 191.817495 17.46)">IEEE 118: MW admitted, AC-secure jobs</text>
    </g>
   </g>
   <g id="axes_2">
@@ -329,8 +329,8 @@ z
       </g>
      </g>
      <g id="text_21">
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(387.90685 224.803187)">first</text>
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(390.194569 233.361975)">come</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(387.90685 224.803187)">first</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(390.194569 233.361975)">come</text>
      </g>
     </g>
     <g id="xtick_7">
@@ -340,8 +340,8 @@ z
       </g>
      </g>
      <g id="text_22">
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(442.525594 224.803187)">DC +</text>
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(437.950157 233.361975)">repair</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(442.525594 224.803187)">DC +</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(437.950157 233.361975)">repair</text>
      </g>
     </g>
     <g id="xtick_8">
@@ -351,8 +351,8 @@ z
       </g>
      </g>
      <g id="text_23">
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(481.130307 224.803187)">constraint</text>
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(481.130307 233.361975)">generation</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(481.130307 224.803187)">constraint</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(481.130307 233.361975)">generation</text>
      </g>
     </g>
     <g id="xtick_9">
@@ -362,8 +362,8 @@ z
       </g>
      </g>
      <g id="text_24">
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(544.899926 224.803187)">local</text>
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(542.612208 233.361975)">search</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(544.899926 224.803187)">local</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(542.612208 233.361975)">search</text>
      </g>
     </g>
     <g id="xtick_10">
@@ -373,8 +373,8 @@ z
       </g>
      </g>
      <g id="text_25">
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(592.655514 224.803187)">DC pick</text>
-      <text style="font-size: 7.6px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(583.504639 233.361975)">(unchecked)</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(592.655514 224.803187)">DC pick</text>
+      <text style="font-size: 7.6px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(583.504639 233.361975)">(unchecked)</text>
      </g>
     </g>
    </g>
@@ -386,7 +386,7 @@ z
       </g>
      </g>
      <g id="text_26">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="364.61" y="215.622492" transform="rotate(-0 364.61 215.622492)">0</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="364.61" y="215.622492" transform="rotate(-0 364.61 215.622492)">0</text>
      </g>
     </g>
     <g id="ytick_10">
@@ -396,7 +396,7 @@ z
       </g>
      </g>
      <g id="text_27">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="364.61" y="192.743991" transform="rotate(-0 364.61 192.743991)">5000</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="364.61" y="192.743991" transform="rotate(-0 364.61 192.743991)">5000</text>
      </g>
     </g>
     <g id="ytick_11">
@@ -406,7 +406,7 @@ z
       </g>
      </g>
      <g id="text_28">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="364.61" y="169.86549" transform="rotate(-0 364.61 169.86549)">10000</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="364.61" y="169.86549" transform="rotate(-0 364.61 169.86549)">10000</text>
      </g>
     </g>
     <g id="ytick_12">
@@ -416,7 +416,7 @@ z
       </g>
      </g>
      <g id="text_29">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="364.61" y="146.986989" transform="rotate(-0 364.61 146.986989)">15000</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="364.61" y="146.986989" transform="rotate(-0 364.61 146.986989)">15000</text>
      </g>
     </g>
     <g id="ytick_13">
@@ -426,7 +426,7 @@ z
       </g>
      </g>
      <g id="text_30">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="364.61" y="124.108488" transform="rotate(-0 364.61 124.108488)">20000</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="364.61" y="124.108488" transform="rotate(-0 364.61 124.108488)">20000</text>
      </g>
     </g>
     <g id="ytick_14">
@@ -436,7 +436,7 @@ z
       </g>
      </g>
      <g id="text_31">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="364.61" y="101.229987" transform="rotate(-0 364.61 101.229987)">25000</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="364.61" y="101.229987" transform="rotate(-0 364.61 101.229987)">25000</text>
      </g>
     </g>
     <g id="ytick_15">
@@ -446,7 +446,7 @@ z
       </g>
      </g>
      <g id="text_32">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="364.61" y="78.351486" transform="rotate(-0 364.61 78.351486)">30000</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="364.61" y="78.351486" transform="rotate(-0 364.61 78.351486)">30000</text>
      </g>
     </g>
     <g id="ytick_16">
@@ -456,7 +456,7 @@ z
       </g>
      </g>
      <g id="text_33">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="364.61" y="55.472985" transform="rotate(-0 364.61 55.472985)">35000</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="364.61" y="55.472985" transform="rotate(-0 364.61 55.472985)">35000</text>
      </g>
     </g>
     <g id="ytick_17">
@@ -466,7 +466,7 @@ z
       </g>
      </g>
      <g id="text_34">
-      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="364.61" y="32.594484" transform="rotate(-0 364.61 32.594484)">40000</text>
+      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="364.61" y="32.594484" transform="rotate(-0 364.61 32.594484)">40000</text>
      </g>
     </g>
    </g>
@@ -481,27 +481,27 @@ L 636.404989 211.988
 " style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_35">
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(389.953756 171.313007)">6.6k</text>
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(387.605834 180.097026)">22/22</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(389.953756 171.313007)">6.6k</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(387.605834 180.097026)">22/22</text>
    </g>
    <g id="text_36">
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(439.93686 85.069423)">25.1k</text>
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(439.93686 93.853441)">22/22</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(439.93686 85.069423)">25.1k</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(439.93686 93.853441)">22/22</text>
    </g>
    <g id="text_37">
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(492.267885 92.925278)">23.4k</text>
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(492.267885 101.709296)">22/22</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(492.267885 92.925278)">23.4k</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(492.267885 101.709296)">22/22</text>
    </g>
    <g id="text_38">
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(544.598911 82.97571)">25.6k</text>
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(544.598911 91.759729)">22/22</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(544.598911 82.97571)">25.6k</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(544.598911 91.759729)">22/22</text>
    </g>
    <g id="text_39">
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(596.929936 49.670936)">32.7k</text>
-    <text style="font-size: 7.8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #111111" transform="translate(596.929936 58.454955)">13/22</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(596.929936 49.670936)">32.7k</text>
+    <text style="font-size: 7.8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111" transform="translate(596.929936 58.454955)">13/22</text>
    </g>
    <g id="text_40">
-    <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="504.007495" y="17.46" transform="rotate(-0 504.007495 17.46)">IEEE 300: MW admitted, AC-secure jobs</text>
+    <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="504.007495" y="17.46" transform="rotate(-0 504.007495 17.46)">IEEE 300: MW admitted, AC-secure jobs</text>
    </g>
   </g>
  </g>
