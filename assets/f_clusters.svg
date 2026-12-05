@@ -120,7 +120,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="139.462244" y="224.528984" transform="rotate(-0 139.462244 224.528984)">'fits alone' (sum)</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="139.462244" y="224.528984" transform="rotate(-0 139.462244 224.528984)">'fits alone' (sum)</text>
      </g>
     </g>
     <g id="xtick_2">
@@ -130,7 +130,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="279.114081" y="224.528984" transform="rotate(-0 279.114081 224.528984)">first come</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="279.114081" y="224.528984" transform="rotate(-0 279.114081 224.528984)">first come</text>
      </g>
     </g>
     <g id="xtick_3">
@@ -140,7 +140,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="418.765919" y="224.528984" transform="rotate(-0 418.765919 224.528984)">largest first</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="418.765919" y="224.528984" transform="rotate(-0 418.765919 224.528984)">largest first</text>
      </g>
     </g>
     <g id="xtick_4">
@@ -150,7 +150,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="558.417756" y="224.528984" transform="rotate(-0 558.417756 224.528984)">best subset (exact)</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="558.417756" y="224.528984" transform="rotate(-0 558.417756 224.528984)">best subset (exact)</text>
      </g>
     </g>
    </g>
@@ -167,7 +167,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="53.14" y="213.894492" transform="rotate(-0 53.14 213.894492)">0</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="53.14" y="213.894492" transform="rotate(-0 53.14 213.894492)">0</text>
      </g>
     </g>
     <g id="ytick_2">
@@ -177,7 +177,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="53.14" y="191.268204" transform="rotate(-0 53.14 191.268204)">2500</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="53.14" y="191.268204" transform="rotate(-0 53.14 191.268204)">2500</text>
      </g>
     </g>
     <g id="ytick_3">
@@ -187,7 +187,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_7">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="53.14" y="168.641915" transform="rotate(-0 53.14 168.641915)">5000</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="53.14" y="168.641915" transform="rotate(-0 53.14 168.641915)">5000</text>
      </g>
     </g>
     <g id="ytick_4">
@@ -197,7 +197,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_8">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="53.14" y="146.015626" transform="rotate(-0 53.14 146.015626)">7500</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="53.14" y="146.015626" transform="rotate(-0 53.14 146.015626)">7500</text>
      </g>
     </g>
     <g id="ytick_5">
@@ -207,7 +207,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_9">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="53.14" y="123.389338" transform="rotate(-0 53.14 123.389338)">10000</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="53.14" y="123.389338" transform="rotate(-0 53.14 123.389338)">10000</text>
      </g>
     </g>
     <g id="ytick_6">
@@ -217,7 +217,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_10">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="53.14" y="100.763049" transform="rotate(-0 53.14 100.763049)">12500</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="53.14" y="100.763049" transform="rotate(-0 53.14 100.763049)">12500</text>
      </g>
     </g>
     <g id="ytick_7">
@@ -227,7 +227,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_11">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="53.14" y="78.136761" transform="rotate(-0 53.14 78.136761)">15000</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="53.14" y="78.136761" transform="rotate(-0 53.14 78.136761)">15000</text>
      </g>
     </g>
     <g id="ytick_8">
@@ -237,7 +237,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_12">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="53.14" y="55.510472" transform="rotate(-0 53.14 55.510472)">17500</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="53.14" y="55.510472" transform="rotate(-0 53.14 55.510472)">17500</text>
      </g>
     </g>
     <g id="ytick_9">
@@ -247,11 +247,11 @@ L -3.5 0
       </g>
      </g>
      <g id="text_13">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="53.14" y="32.884184" transform="rotate(-0 53.14 32.884184)">20000</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="53.14" y="32.884184" transform="rotate(-0 53.14 32.884184)">20000</text>
      </g>
     </g>
     <g id="text_14">
-     <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="18.567813" y="117.22" transform="rotate(-90 18.567813 117.22)">total MW over 90 clusters</text>
+     <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="18.567813" y="117.22" transform="rotate(-90 18.567813 117.22)">total MW over 90 clusters</text>
     </g>
    </g>
    <g id="patch_11">
@@ -265,7 +265,7 @@ L 637.74 210.26
 " style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_15">
-    <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="348.94" y="18.18" transform="rotate(-0 348.94 18.18)">deciding as a cluster: same requests, every answer AC-checked</text>
+    <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="348.94" y="18.18" transform="rotate(-0 348.94 18.18)">deciding as a cluster: same requests, every answer AC-checked</text>
    </g>
    <g id="legend_1">
     <g id="patch_13">
@@ -278,7 +278,7 @@ z
 " style="fill: none; stroke: #111111; stroke-linejoin: miter"/>
     </g>
     <g id="text_16">
-     <text style="font-size: 8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: start; fill: #111111" x="287.89625" y="37.50125" transform="rotate(-0 287.89625 37.50125)">single outages (P1)</text>
+     <text style="font-size: 8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: start; fill: #111111" x="287.89625" y="37.50125" transform="rotate(-0 287.89625 37.50125)">single outages (P1)</text>
     </g>
     <g id="patch_14">
      <path d="M 265.49625 49.34125 
@@ -289,7 +289,7 @@ z
 " style="fill: url(#h52e1593075); stroke: #111111; stroke-linejoin: miter"/>
     </g>
     <g id="text_17">
-     <text style="font-size: 8px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: start; fill: #111111" x="287.89625" y="49.34125" transform="rotate(-0 287.89625 49.34125)">plus common-tower doubles (P7)</text>
+     <text style="font-size: 8px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: start; fill: #111111" x="287.89625" y="49.34125" transform="rotate(-0 287.89625 49.34125)">plus common-tower doubles (P7)</text>
     </g>
    </g>
   </g>

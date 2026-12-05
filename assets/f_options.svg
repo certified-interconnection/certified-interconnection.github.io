@@ -100,7 +100,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="195.82" y="210.448984" transform="rotate(-0 195.82 210.448984)">0</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="195.82" y="210.448984" transform="rotate(-0 195.82 210.448984)">0</text>
      </g>
     </g>
     <g id="xtick_2">
@@ -110,7 +110,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="279.027308" y="210.448984" transform="rotate(-0 279.027308 210.448984)">2000</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="279.027308" y="210.448984" transform="rotate(-0 279.027308 210.448984)">2000</text>
      </g>
     </g>
     <g id="xtick_3">
@@ -120,7 +120,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="362.234617" y="210.448984" transform="rotate(-0 362.234617 210.448984)">4000</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="362.234617" y="210.448984" transform="rotate(-0 362.234617 210.448984)">4000</text>
      </g>
     </g>
     <g id="xtick_4">
@@ -130,7 +130,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="445.441925" y="210.448984" transform="rotate(-0 445.441925 210.448984)">6000</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="445.441925" y="210.448984" transform="rotate(-0 445.441925 210.448984)">6000</text>
      </g>
     </g>
     <g id="xtick_5">
@@ -140,7 +140,7 @@ L 0 3.5
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="528.649233" y="210.448984" transform="rotate(-0 528.649233 210.448984)">8000</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="528.649233" y="210.448984" transform="rotate(-0 528.649233 210.448984)">8000</text>
      </g>
     </g>
     <g id="xtick_6">
@@ -150,11 +150,11 @@ L 0 3.5
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="611.856541" y="210.448984" transform="rotate(-0 611.856541 210.448984)">10000</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="611.856541" y="210.448984" transform="rotate(-0 611.856541 210.448984)">10000</text>
      </g>
     </g>
     <g id="text_7">
-     <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #111111" x="416.78" y="223.693672" transform="rotate(-0 416.78 223.693672)">extra MW over the best plain subset (18,271 MW), 90 clusters, IEEE 118</text>
+     <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: middle; fill: #111111" x="416.78" y="223.693672" transform="rotate(-0 416.78 223.693672)">extra MW over the best plain subset (18,271 MW), 90 clusters, IEEE 118</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -170,7 +170,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_8">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="188.82" y="30.694942" transform="rotate(-0 188.82 30.694942)">trip generation after an outage</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="188.82" y="30.694942" transform="rotate(-0 188.82 30.694942)">trip generation after an outage</text>
      </g>
     </g>
     <g id="ytick_2">
@@ -180,7 +180,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_9">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="188.82" y="61.173903" transform="rotate(-0 188.82 61.173903)">connect at partial size</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="188.82" y="61.173903" transform="rotate(-0 188.82 61.173903)">connect at partial size</text>
      </g>
     </g>
     <g id="ytick_3">
@@ -190,7 +190,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_10">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="188.82" y="91.627629" transform="rotate(-0 188.82 91.627629)">flexible load (drops to 0)</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="188.82" y="91.627629" transform="rotate(-0 188.82 91.627629)">flexible load (drops to 0)</text>
      </g>
     </g>
     <g id="ytick_4">
@@ -200,7 +200,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_11">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="188.82" y="122.081355" transform="rotate(-0 188.82 122.081355)">flexible load (keeps 50%)</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="188.82" y="122.081355" transform="rotate(-0 188.82 122.081355)">flexible load (keeps 50%)</text>
      </g>
     </g>
     <g id="ytick_5">
@@ -210,7 +210,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_12">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="188.82" y="152.535082" transform="rotate(-0 188.82 152.535082)">battery at load (25%)</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="188.82" y="152.535082" transform="rotate(-0 188.82 152.535082)">battery at load (25%)</text>
      </g>
     </g>
     <g id="ytick_6">
@@ -220,7 +220,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_13">
-      <text style="font-size: 9.5px; font-family:'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-anchor: end; fill: #111111" x="188.82" y="182.988808" transform="rotate(-0 188.82 182.988808)">open one line</text>
+      <text style="font-size: 9.5px; font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; text-anchor: end; fill: #111111" x="188.82" y="182.988808" transform="rotate(-0 188.82 182.988808)">open one line</text>
      </g>
     </g>
    </g>
@@ -251,22 +251,22 @@ L 0 -3
 " style="stroke: #111111"/>
     </defs>
     <g clip-path="url(#pd6f4ed36bd)">
-     <use xlink:href="#m2bed34f7f2" x="471.553626" y="27.085684" style="fill: #ffffff; stroke: #111111"/>
-     <use xlink:href="#m2bed34f7f2" x="360.168623" y="57.53941" style="fill: #ffffff; stroke: #111111"/>
-     <use xlink:href="#m2bed34f7f2" x="276.055871" y="87.993137" style="fill: #ffffff; stroke: #111111"/>
-     <use xlink:href="#m2bed34f7f2" x="276.026645" y="118.446863" style="fill: #ffffff; stroke: #111111"/>
-     <use xlink:href="#m2bed34f7f2" x="213.797563" y="148.90059" style="fill: #ffffff; stroke: #111111"/>
-     <use xlink:href="#m2bed34f7f2" x="199.80979" y="179.354316" style="fill: #ffffff; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="471.553626" y="27.085684" style="fill: #1f77b4; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="360.168623" y="57.53941" style="fill: #1f77b4; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="276.055871" y="87.993137" style="fill: #1f77b4; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="276.026645" y="118.446863" style="fill: #1f77b4; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="213.797563" y="148.90059" style="fill: #1f77b4; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="199.80979" y="179.354316" style="fill: #1f77b4; stroke: #111111"/>
     </g>
    </g>
    <g id="line2d_14">
     <g clip-path="url(#pd6f4ed36bd)">
-     <use xlink:href="#m2bed34f7f2" x="616.69619" y="27.085684" style="fill: #ffffff; stroke: #111111"/>
-     <use xlink:href="#m2bed34f7f2" x="447.271149" y="57.53941" style="fill: #ffffff; stroke: #111111"/>
-     <use xlink:href="#m2bed34f7f2" x="344.212018" y="87.993137" style="fill: #ffffff; stroke: #111111"/>
-     <use xlink:href="#m2bed34f7f2" x="349.312418" y="118.446863" style="fill: #ffffff; stroke: #111111"/>
-     <use xlink:href="#m2bed34f7f2" x="249.111057" y="148.90059" style="fill: #ffffff; stroke: #111111"/>
-     <use xlink:href="#m2bed34f7f2" x="225.482677" y="179.354316" style="fill: #ffffff; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="616.69619" y="27.085684" style="fill: #1f77b4; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="447.271149" y="57.53941" style="fill: #1f77b4; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="344.212018" y="87.993137" style="fill: #1f77b4; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="349.312418" y="118.446863" style="fill: #1f77b4; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="249.111057" y="148.90059" style="fill: #1f77b4; stroke: #111111"/>
+     <use xlink:href="#m2bed34f7f2" x="225.482677" y="179.354316" style="fill: #1f77b4; stroke: #111111"/>
     </g>
    </g>
    <g id="patch_9">
